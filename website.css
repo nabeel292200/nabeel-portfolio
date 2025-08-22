@@ -1,0 +1,85 @@
+ .navbar {
+      background: linear-gradient(90deg, #0f0e0e, #520c0c); /* Gold → White */
+    
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 34px;
+      color: #8c0707ef !important;
+    }
+    .nav-link {
+      font-weight: 600;
+      margin-left: 20px;
+      color: #e7e293 !important;
+      transition: 0.3s;
+    }
+    .nav-link:hover {
+      color: #e1dcdc !important; /* Gold hover effect */
+    }
+    body{
+        background: linear-gradient(to right, rgb(21, 17, 17), rgb(118, 13, 13));
+      
+    }
+    /* .img1{
+        height: 5px;
+        
+        margin-left:222px;
+        padding-top: 100PX; */
+        
+    /* } */
+    .hero h1,
+.hero p {
+  color: #e5eef0; /* You can also use #fff for white */
+}
+#cont{
+    margin-top: 200px;
+}
+#const1{
+    margin-top: 180px;
+    margin-left: 80px;
+}
+.imgabout{
+  width: 450px;
+  height: 450px;
+  margin-top: 80px;
+  margin-left: 100px;
+  border-radius: 50px;
+}
+#about{
+  margin-top: 50px;
+  
+}
+.imgpr1{
+  width: 500px;
+  height:300px ;
+  margin-bottom: 50px;
+}
+.imgpr{
+  width:500px ;
+  height:300px ;
+  margin-bottom: 50px;
+}
+.nav-link:hover{
+  text-decoration: uderline;
+  transform: scale(1.1);
+  text-shadow: #edede4;
+  color: #e3dada;
+}
+#navbarok{
+  border-radius: 0%;
+}
+#project4:hover{
+  transform:scale(1.1) ;
+   transition: all 0.5s ease-in-out;
+}
+#project2:hover{
+  transform: scale(1.3);
+  transition: all 0.5s ease-in-out;
+}
+.contact{
+  margin-bottom: 50px;
+}
+.form-group{
+  color: rgb(73, 4, 4);
+  font-size: x-large;
+}
